@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ╔══════════════════════════════════════════════════╗
 # ║  mocha-dotfiles installer                        ║
-# ║  Premium macOS terminal setup                    ║
+# ║  macOS terminal setup                             ║
 # ╚══════════════════════════════════════════════════╝
 
 BOLD='\033[1m'

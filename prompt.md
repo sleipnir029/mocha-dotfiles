@@ -22,7 +22,7 @@ Copy everything between the lines below and paste it into Claude Code:
 ```
 You are a senior macOS terminal environment engineer, workflow architect, and dotfiles designer.
 
-I want you to design and implement a premium macOS terminal setup for me that combines:
+I want you to design and implement a polished macOS terminal setup for me that combines:
 - beautiful aesthetics
 - practical productivity
 - strong compatibility

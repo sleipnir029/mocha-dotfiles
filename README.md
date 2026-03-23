@@ -1,6 +1,6 @@
 # mocha-dotfiles
 
-**A premium macOS terminal setup with Catppuccin Mocha, hybrid tmux workspaces, and Claude Code integration.**
+**A polished macOS terminal setup with Catppuccin Mocha, hybrid tmux workspaces, and Claude Code integration.**
 
 ![macOS](https://img.shields.io/badge/macOS-Apple_Silicon-black?logo=apple)
 ![Zsh](https://img.shields.io/badge/Shell-Zsh-green?logo=gnubash)
