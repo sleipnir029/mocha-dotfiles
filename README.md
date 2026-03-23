@@ -107,7 +107,6 @@ Neovim (beginner config — 6 plugins)
 | tmux Workspace | ![tmux](assets/tmux-workspace.png) |
 | Neovim | ![neovim](assets/neovim-preview.png) |
 | shell-help Dashboard | ![help](assets/shell-help.png) |
-| fzf Project Picker | ![fzf](assets/fzf-picker.png) |
 
 ---
 
