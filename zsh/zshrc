@@ -1,0 +1,48 @@
+# ╔══════════════════════════════════════════════════╗
+# ║  ~/.zshrc — Thin Orchestrator                   ║
+# ║  All logic lives in ~/.config/shell/*.zsh        ║
+# ╚══════════════════════════════════════════════════╝
+
+# ─── PATH ─────────────────────────────────────────────
+export PATH="$HOME/.local/bin:$PATH"
+# Add your own PATH entries here:
+# export PATH="/your/custom/path:$PATH"
+
+# ─── ZSH Options ──────────────────────────────────────
+HISTFILE="$HOME/.zhistory"
+HISTSIZE=10000
+SAVEHIST=10000
+setopt share_history
+setopt hist_expire_dups_first
+setopt hist_ignore_dups
+setopt hist_ignore_space
+setopt hist_verify
+setopt auto_cd
+setopt correct
+
+# ─── Completion System ────────────────────────────────
+autoload -Uz compinit
+compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
+zstyle ':completion:*' menu select
+zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
+
+# ─── Key Bindings ─────────────────────────────────────
+bindkey '^[[A' history-search-backward
+bindkey '^[[B' history-search-forward
+bindkey '^A' beginning-of-line
+bindkey '^E' end-of-line
+
+# ─── Source Modular Configs ───────────────────────────
+# Order: conda first (environments), tools last (syntax-hl + starship)
+for config_file in \
+    "$HOME/.config/shell/conda.zsh" \
+    "$HOME/.config/shell/aliases.zsh" \
+    "$HOME/.config/shell/functions.zsh" \
+    "$HOME/.config/shell/tmux-workspaces.zsh" \
+    "$HOME/.config/shell/notes.zsh" \
+    "$HOME/.config/shell/shell-help.zsh" \
+    "$HOME/.config/shell/tools.zsh"
+do
+    [[ -f "$config_file" ]] && source "$config_file"
+done
